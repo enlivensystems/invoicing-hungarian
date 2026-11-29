@@ -21,7 +21,7 @@ object Dependencies {
     "com.softwaremill.retry" %% "retry" % "0.3.6",
     "org.bouncycastle" % "bcprov-jdk18on" % "1.87",
     "joda-time" % "joda-time" % "2.15.1",
-    "net.datafaker" % "datafaker" % "2.7.0",
+    "net.datafaker" % "datafaker" % "3.0.0",
     "com.github.mifmif" % "generex" % "1.0.2"
   )
 
