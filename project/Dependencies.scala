@@ -8,7 +8,7 @@ object Dependencies {
     "org.scala-lang.modules" %% "scala-parser-combinators" % "2.2.0",
     "org.scala-lang.modules" %% "scala-parallel-collections" % "1.3.0",
     "org.http4s" %% "http4s-ember-client" % "0.23.39",
-    "com.typesafe.scala-logging" %% "scala-logging" % "3.9.6",
+    "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0",
     "org.slf4j" % "slf4j-api" % "2.0.20",
     "org.apache.logging.log4j" % "log4j-slf4j2-impl" % "2.26.1",
     "com.typesafe.akka" %% "akka-actor" % "2.8.0",
