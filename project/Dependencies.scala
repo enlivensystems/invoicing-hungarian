@@ -20,7 +20,7 @@ object Dependencies {
     "javax.xml.bind" % "jaxb-api" % "2.3.1",
     "com.softwaremill.retry" %% "retry" % "0.3.6",
     "org.bouncycastle" % "bcprov-jdk18on" % "1.87",
-    "joda-time" % "joda-time" % "2.15.1",
+    "joda-time" % "joda-time" % "2.15.2",
     "net.datafaker" % "datafaker" % "3.0.0",
     "com.github.mifmif" % "generex" % "1.0.2"
   )
